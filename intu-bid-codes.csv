@@ -1,0 +1,36 @@
+bank_name,intu_bid,org,fid,country,currency,default_type
+"Chase Bank",2430,B1,10898,US,USD,CHECKING
+"Bank of America",10898,HAN,5959,US,USD,CHECKING
+"Wells Fargo",3000,WF,3000,US,USD,CHECKING
+"American Express",3101,AMEX,3101,US,USD,CREDITCARD
+"Capital One",15550,CapitalOne,1001,US,USD,CREDITCARD
+"Citibank",24909,Citigroup,24909,US,USD,CHECKING
+"U.S. Bank",14608,USBank,14608,US,USD,CHECKING
+"PNC Bank",15556,PNC,15556,US,USD,CHECKING
+"TD Bank (US)",1002,TDBank,1002,US,USD,CHECKING
+"Truist Bank",3000,Truist,3000,US,USD,CHECKING
+"Mercury (via Wells Fargo BID)",3000,Mercury,3000,US,USD,CHECKING
+"Relay Financial (via Generic BID)",3000,Relay,3000,US,USD,CHECKING
+"Brex Corporate Card",3000,Brex,3000,US,USD,CREDITCARD
+"Ramp Corporate Card",3000,Ramp,3000,US,USD,CREDITCARD
+"Stripe Payouts / Balance",3000,Stripe,3000,US,USD,CHECKING
+"PayPal Business",3000,PayPal,3000,US,USD,CHECKING
+"Discover Card",7101,Discover,7101,US,USD,CREDITCARD
+"Charles Schwab Bank",5104,Schwab,5104,US,USD,CHECKING
+"Ally Bank",15550,Ally,15550,US,USD,CHECKING
+"Navy Federal Credit Union",1001,NFCU,1001,US,USD,CHECKING
+"USAA Federal Savings",24591,USAA,24591,US,USD,CHECKING
+"Huntington National Bank",3000,Huntington,3000,US,USD,CHECKING
+"Regions Bank",3000,Regions,3000,US,USD,CHECKING
+"Fifth Third Bank",3000,FifthThird,3000,US,USD,CHECKING
+"KeyBank",3000,KeyBank,3000,US,USD,CHECKING
+"Citizens Bank",3000,Citizens,3000,US,USD,CHECKING
+"M&T Bank",3000,MTBank,3000,US,USD,CHECKING
+"BMO Bank (US)",3000,BMO,3000,US,USD,CHECKING
+"RBC Royal Bank (Canada)",00003,RBC,00003,CA,CAD,CHECKING
+"TD Canada Trust",00004,TDCA,00004,CA,CAD,CHECKING
+"Scotiabank (Canada)",00002,Scotia,00002,CA,CAD,CHECKING
+"CIBC (Canada)",00010,CIBC,00010,CA,CAD,CHECKING
+"BMO Bank of Montreal (CA)",00001,BMOCA,00001,CA,CAD,CHECKING
+"Generic US Bank (Safe BID 3000)",3000,GenericUS,3000,US,USD,CHECKING
+"Generic Canadian Bank (BID 00003)",00003,GenericCA,00003,CA,CAD,CHECKING

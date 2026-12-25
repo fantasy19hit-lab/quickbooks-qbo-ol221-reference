@@ -1,0 +1,29 @@
+Date,Payee,Debit,Credit,Memo
+2026-12-22,Stripe Payout,,5180.00,Daily settlement
+2026-12-20,Rippling Payroll,4200.00,,December cycle 2
+2026-12-18,AWS EMEA,245.10,,Production cluster
+2026-12-17,Acme Enterprise Wire,,9500.00,Annual contract
+2026-12-15,Figma Inc,75.00,,Design team
+2026-12-14,Linear Software,40.00,,Engineering seats
+2026-12-12,Stripe Payout,,3940.25,Daily settlement
+2026-12-11,Brex Auto-Pay,1890.40,,Card balance
+2026-12-10,Vercel Pro,40.00,,Frontend deploys
+2026-12-09,Gartner Research & Advisory,450.00,,Market report
+2026-12-08,Supabase Inc,25.00,,Database pro
+2026-12-06,Rippling Payroll,4200.00,,December cycle 1
+2026-12-05,Stripe Payout,,4610.00,Daily settlement
+2026-12-04,WeWork Membership,950.00,,Desk passes
+2026-12-03,Cloudflare Registrar,36.00,,Domain renewals
+2026-12-02,PostHog Analytics,68.20,,Product events
+2026-12-01,Google Cloud Platform,182.75,,Compute engine
+2026-11-29,Stripe Payout,,3290.80,Daily settlement
+2026-11-28,Resend Email,20.00,,Transactional mail
+2026-11-26,Twilio Inc,45.00,,SMS credits
+2026-11-25,Northwind Corp ACH,,6200.00,Q4 invoice
+2026-11-24,Github Enterprise,84.00,,Code hosting
+2026-11-22,Sentry Error Tracking,29.00,,Monitoring
+2026-11-20,Datadog Cloud,135.00,,APM traces
+2026-11-19,Loom Inc,30.00,,Async video
+2026-11-18,Stripe Payout,,4115.00,Daily settlement
+2026-11-16,1Password Business,48.00,,Vault seats
+2026-11-15,Slack Pro,64.00,,Team chat
